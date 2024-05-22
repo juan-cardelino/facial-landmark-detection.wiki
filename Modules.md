@@ -1,8 +1,6 @@
 # Procesamiento
 
-### Instalation
-
-This module use numpy, json, cv2 and an internal module elipse
+This module use the landmarks to calculate all facial features
 
 ### Functions
 
@@ -12,7 +10,7 @@ This function takes the name of a file as archivo and a condicion as verbose. If
 
 #### extraer_x_e_y(a)
 
-This function takes an array of the points and transform them in two array, one with the x coordeantes ans other with the y coordenates.
+This function takes an array of the points and transform them in two array, one with the x coordeantes and other with the y coordenates.
 
 ### Verbose
 
@@ -27,9 +25,7 @@ If verbose is equal or greater than 3, the code also prints the calculated param
 
 # Elipse
 
-### Instalation
-
-This module use math, random, numpy and scipy
+This module is use to aproximate the landmarks of the eye into an elipse by conic least squares.
 
 ### Functions
 
