@@ -1,3 +1,7 @@
+# Find_landmark
+
+This module 
+
 # Procesamiento
 
 This module use the landmarks to calculate all facial features
@@ -12,6 +16,14 @@ This function takes the name of a file as archivo and a condicion as verbose. If
 
 This function takes an array of the points and transform them in two array, one with the x coordeantes and other with the y coordenates.
 
+#### Calculos(right_eye, left_eye, forehead, mouth)
+
+This function takes the right eye, left eye, forehead and mouth landmarks to calculate all facial features.
+
+#### guardar_marcadores()
+
+This function takes the calculates landmarks and save them in a json file.
+
 ### Verbose
 
 Verbose is a condition that make certain parts of the code work. 
@@ -22,6 +34,7 @@ If verbose is equal or greater than 2, the code also shows the image with some c
 
 If verbose is equal or greater than 3, the code also prints the calculated parameters in the command window
 
+# Graficar
 
 # Elipse
 
