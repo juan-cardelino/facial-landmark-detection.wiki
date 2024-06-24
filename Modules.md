@@ -2,19 +2,20 @@
 
 This module 
 
+
+
+
 # Procesamiento
 
 This module use the landmarks to calculate all facial features
 
-### Functions
+### Main functions
 
-#### carga_marcadores(archivo, verbose)
+#### carga_marcadores(file, max_faces, json_dir = 'json')
 
-This function takes the name of a file as archivo and a condicion as verbose. If verbose is True, it takes the markers from a json file, if verbose is False it takes the markers from a txt file.
-
-#### extraer_x_e_y(a)
-
-This function takes an array of the points and transform them in two array, one with the x coordeantes and other with the y coordenates.
+#### load_landmarks(json_file, json_dir = 'json',  max_faces = 1)
+ 
+This function takes the name and direction of json file as json_file and json_dir, also takes the amount of faces to unpack as max_faces (unpack minimun between max_faces and faces able in json). It returns the image file name, arrays with landmarks of right_eye, left_eye, forehead, mouth and boundingbox of every face, also returns the amount of faces unpacked.
 
 #### Calculos(right_eye, left_eye, forehead, mouth)
 
@@ -22,17 +23,39 @@ This function takes the right eye, left eye, forehead and mouth landmarks to cal
 
 #### guardar_marcadores()
 
-This function takes the calculates landmarks and save them in a json file.
+#### save_features()
 
-### Verbose
+This function takes the calculated facial features and save them in a json file.
 
-Verbose is a condition that make certain parts of the code work. 
+### Useful functions
 
-If verbose is equal or greater than 1, the code executes the calculations and save the results in a json file.
+#### norma(v)
 
-If verbose is equal or greater than 2, the code also shows the image with some calculations shown.
+#### norm(v)
 
-If verbose is equal or greater than 3, the code also prints the calculated parameters in the command window
+This algorith takes a vector as v and returns its two dimention norm.
+
+#### producto_escalar(u, v)
+
+#### dot_product(u, v)
+
+This algorithm takes two vectors as u and v and returns the dot product of the two vectors
+
+#### cambio(vector, eje_u)
+
+#### axis_projection(vector, axis)
+
+This algorithm takes a vector and a axis, and return the proyections of the vector in the axis and its perpendicular counterpart
+
+#### extraer_x_e_y(a)
+
+#### get_x_y(a)
+
+This algorithm takes as input a two dimensional array and return the first two columns.
+
+#### get_best_ellipse_radius(points, angle)
+
+This algorithm takes a 6 points array and an angle. It calculate the parameters of the ellipse that best fits base on the radius from the point centroid. This parameters are return in a dict.
 
 # Graficar
 
@@ -42,10 +65,13 @@ This module is use to aproximate the landmarks of the eye into an elipse by coni
 
 ### Functions
 
+#### get_x_y(a)
+
+This algorithm takes as input a two dimensional array and return the first two columns.
+
 #### get_ellipse(center, major, ratio, rotation, n_points)
 
 This algorithm takes as input the center, major axis, ratio (major axis/minor axis) and rotation of the ellipse, also the amount of points. It returns an array with points of the ellipse, the array has a length equal to the amount of points.
-
 
 #### get_random_ellipse(center, n_points)
 
@@ -63,6 +89,6 @@ This algorithm takes two array, ones with the x coordenate of the points and oth
 
 This algorithm takes an array with the cartesian coefficients of the conic and transform them into the parameters of the ellipse. It returns this parameters in a dict.
 
-#### get_best_ellipse_alt(points)
+#### get_best_ellipse_conical(points)
 
 This algorithm takes the points and use the functions fit_elipse and cart_to_pol to get the parameters of the elipse that best fit the points. This parameters are return in a dict.
