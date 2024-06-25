@@ -1,6 +1,8 @@
 # Find_landmark
 
-This module 
+This module find landmarks from images in a folder and save them
+
+### find_landmarks(imagenes)
 
 
 
