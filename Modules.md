@@ -6,16 +6,13 @@ This module find landmarks from images in a folder and save them
 
 
 
-
 # Procesamiento
 
 This module use the landmarks to calculate all facial features
 
 ### Main functions
 
-#### carga_marcadores(file, max_faces, json_dir = 'json')
-
-#### load_landmarks(json_file, json_dir = 'json',  max_faces = 1)
+#### load_landmarks(json_file, max_faces, json_dir = 'json')
  
 This function takes the name and direction of json file as json_file and json_dir, also takes the amount of faces to unpack as max_faces (unpack minimun between max_faces and faces able in json). It returns the image file name, arrays with landmarks of right_eye, left_eye, forehead, mouth and boundingbox of every face, also returns the amount of faces unpacked.
 
@@ -23,33 +20,27 @@ This function takes the name and direction of json file as json_file and json_di
 
 This function takes the right eye, left eye, forehead and mouth landmarks to calculate all facial features.
 
-#### guardar_marcadores()
-
 #### save_features()
 
 This function takes the calculated facial features and save them in a json file.
 
 ### Useful functions
 
-#### norma(v)
-
 #### norm(v)
 
-This algorith takes a vector as v and returns its two dimention norm.
+This algorith takes a vector as v and returns its two-dimensional norm.
 
-#### producto_escalar(u, v)
-
-#### dot_product(u, v)
+#### dot_product(v, u)
 
 This algorithm takes two vectors as u and v and returns the dot product of the two vectors
 
-#### cambio(vector, eje_u)
+#### proyection(v, u)
 
-#### axis_projection(vector, axis)
+This algorithm takes two vectors as u and v and returns the proyection of v in u
+
+#### change_base(vector, axis)
 
 This algorithm takes a vector and a axis, and return the proyections of the vector in the axis and its perpendicular counterpart
-
-#### extraer_x_e_y(a)
 
 #### get_x_y(a)
 
@@ -61,15 +52,45 @@ This algorithm takes a 6 points array and an angle. It calculate the parameters 
 
 # Graficar
 
+### Functions
+
+#### graph_circle(frame, a, color, thickness)
+
+This algorithm takes a frame, an array of points as a, a color and a tickness. It graphs all the point with the given color and thickness in the frame. It return the frame.
+
+#### graph_ellipse(frame, ellipse_values, color, thickness)
+
+This algorithm takes a frame, ellipse values, a color and thicknees. It return the frame with the ellipse graphed.
+
+#### graph_face_section(frame, right_eye=[], left_eye=[], mouth=[], forehead=[], color = (255, 0, 0))
+
+This algorithm takes a frame, face sections (up to four) as array and a color. It return the frame with all sections graphed.
+
+#### graph_eyes(frame, right_eye_centroid, left_eye_centroid, rigth_eye_ellipse_values, left_eye_ellipse_values, color = (0, 255, 0))
+
+This algorithm takes a frame, eyes centroids, eyes ellipse values and a color. It return the frame with the centoroids and ellipse graphed
+
+#### graph_projection(frame, origin, axis, distance, color = (0, 0, 255))
+
+This algorithm takes a frame, an origin point, axis, distance and color. It returns the frame with a line from origin to distance in axis direction graphed.
+
+#### boundingbox(frame, boundingbox, color)
+
+This algorithm takes a frame boundingbox and color. It returns a frame with the boundingbox graphed.
+
+#### graph_letter(frame, letter, coordenate, color, thickness)
+
+This algorithm takes a frame, letter, coordenate, color and thickness. It returns the frame with the letter graphed in the coordenate.
+
+#### graph_axis(frame, origin, axis, length, color = (255, 255, 255))
+
+This algorithm takes a frame, an origin point, axis, length and color. It returns the frame with a line from lenght in -axis direction to lenght in axis direction graphed.
+
 # Elipse
 
 This module is use to aproximate the landmarks of the eye into an elipse by conic least squares.
 
 ### Functions
-
-#### get_x_y(a)
-
-This algorithm takes as input a two dimensional array and return the first two columns.
 
 #### get_ellipse(center, major, ratio, rotation, n_points)
 
