@@ -2,11 +2,11 @@
 
 This module find landmarks from images in a folder and save them in a json file.
 
-### find_landmarks(imagenes, ...)
+#### find_landmarks(imagenes, ...)
 
 This function take a list of images and other setup variables. It finds if there are faces in the image, if there are faces, it calculate thir landmark and save them in a json file.
 
-### save_in_json(to_save, name, json_dir = "Json", json_suffix = 'deteccion')
+#### save_in_json(to_save, name, json_dir = "Json", json_suffix = 'deteccion')
 
 This sub function, takes dict and saves it in a json file.
 
