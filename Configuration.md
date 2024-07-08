@@ -80,7 +80,7 @@ Name of video output of camera-to-video and video input of show-video. Default "
 
 Intager that restrict the maximum amount of frames in camera-to-video. Default 100
 
-### Camera control
+### Camera_control
 
 Configuration of roll-angle and yaw-angle program.
 
@@ -96,19 +96,31 @@ Name of video output of roll-angle. Default "roll_angle"
 
 Name of video output of yaw-angle. Default "yaw_angle"
 
-"pipeline": {
-        
-        },
-        "binarizar dataset": {
-            "dataset_dir": "FFHQ_json_features",
-            "dataset_binarizada": "ffhq-feature-dataset-binarizado",
-            "verbose": 0
-        },
-        "color dataset":{
-            "dataset_input": "ffhq-dataset-v2",
-            "dataset_output": "ffhq-dataset-color",
-            "verbose": 0
-        }
+### Binarizar_dataset
+
+Configuration of reducir-y-binarizar-dataset, control-dataset-binarizada and control-dataset-continuos programs.
+
+#### Dataset_dir
+
+Direction of the input dataset jsons to reducir-y-binarizar-dataset, control-dataset-headpose and control-dataset-continuos.
+
+#### Dataset_binarizada
+
+Direction and name of the output of reducir-y-binarizar-dataset and input of control-dataset-binarizada
+
+### Color_dataset
+
+Configuration of reducir-y-color-dataset and control-dataset-color programs.
+
+#### Dataset_input
+
+Direction and name of the input dataset to reducir-y-color-dataset.
+
+#### Datase_output
+
+Direction and name of the output of reducir-y-color-dataset and input of control-dataset-color
+
+
 
 
 
