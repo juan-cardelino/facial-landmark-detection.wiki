@@ -36,3 +36,8 @@ This function takes 2 list (A and B) and a condition. If condition in true, retu
 #### takeout_0(a)
 
 This function takes a list of sting numbers with left 0 (ex: 0001) and return a list of string number without left 0 (ex:1)
+
+
+# More infromation 
+
+Find more about the programs inner workings on [miro/Database](https://miro.com/app/board/uXjVKVwTq8w=/)
