@@ -4,7 +4,7 @@ This module find landmarks from images in a folder and save them in a json file.
 
 #### find_landmarks(imagenes, ...)
 
-This function take a list of images and other setup variables. It finds if there are faces in the image, if there are faces, it calculate thir landmark and save them in a json file.
+This function take a list of images and other setup variables. It finds if there are faces in the image, if there are faces, it calculate their landmark and save them in a json file.
 
 #### save_in_json(to_save, name, json_dir = "Json", json_suffix = 'deteccion')
 
@@ -138,4 +138,7 @@ This function takes an array with the cartesian coefficients of the conic and tr
 
 #### get_best_ellipse_conical(points)
 
-This function takes the points and use the functions fit_elipse and cart_to_pol to get the parameters of the elipse that best fit the points. This parameters are return in a dict.
+This function takes the points and use the functions [fit_elipse](#fit_ellipsex-y) and [cart_to_pol](#cart_to_pol) to get the parameters of the elipse that best fit the points. This parameters are return in a dict.
+
+# More information
+Find more about the programs inner workings on [miro/Modulos](https://miro.com/app/board/uXjVKVwTq8w=/)
