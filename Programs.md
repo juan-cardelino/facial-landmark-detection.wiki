@@ -38,6 +38,25 @@ This program takes a video an show on screen
 
 It starts by loading initial setup from [configuracion][configuration].json
 
-The program separate the video capture by frames and show them on creen.
+The program separate the video capture by frames and show them on screen.
+
+### roll-angle
+
+This program takes a video and estimates the roll angle of the faces present in the video.
+
+It starts by loading initial setup from [configuracion][configuration].json.
+
+The program calculates facial landmarks, then calculates de roll angle of the face.
+
+### yaw-angle
+
+This program takes a video and estimates the yaw angle of the faces present in the video.
+
+It starts by loading initial setup from [configuracion][configuration].json.
+
+The program calculates facial landmarks, then it calculates the face centroid and the face boundingbox center. The distance between this two points is use to calculate the yaw angle.
+
+# More information
+Find more about the programs inner workings on [miro/Programas](https://miro.com/app/board/uXjVKVwTq8w=/)
 
 [configuration]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Configuration
