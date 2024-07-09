@@ -10,7 +10,7 @@ Direction of the folder where the face and landmark detection models are stored.
 
 ### Input_dir
 
-Direction of the folder where the images to process by [facial-featur-from-file][from-file] program are stored. Default "input"
+Direction of the folder where the images to process by [facial-featur-from-file][file] program are stored. Default "input"
 
 ### Output_dir
 
@@ -98,27 +98,27 @@ Name of video output of yaw-angle. Default "yaw_angle"
 
 ### Binarizar_dataset
 
-Configuration of [reducir-y-binarizar-dataset][reducir-y-binarizar-dataset], [control-dataset-binarizada][control-dataset-binarizada] and [control-dataset-continuos][control-dataset-continuos] programs.
+Configuration of [reducir-y-binarizar-dataset][reducir-y-binarizar-dataset], [control-database-binarizada][control-database-binarizada] and [control-database-continuous][control-database-continuous] programs.
 
 #### Dataset_dir
 
-Direction of the input dataset jsons to [reducir-y-binarizar-dataset][reducir-y-binarizar-dataset], [control-dataset-headpose][control-dataset-headpose] and [control-dataset-continuos][control-dataset-continuos]. Default "FFHQ_json_features"
+Direction of the input dataset jsons to reducir-y-binarizar-dataset, control-database-headpose and control-database-continuous. Default "FFHQ_json_features"
 
 #### Dataset_binarizada
 
-Direction and name of the output of [reducir-y-binarizar-dataset][reducir-y-binarizar-dataset] and input of [control-dataset-binarizada][control-dataset-binarizada]. Default "ffhq-feature-dataset-binarizado"
+Direction and name of the output of reducir-y-binarizar-dataset and input of control-database-binarizada. Default "ffhq-feature-dataset-binarizado"
 
 ### Color_dataset
 
-Configuration of [reducir-y-color-dataset][reducir-y-color-dataset] and [control-dataset-color][control-dataset-color] programs. 
+Configuration of [reducir-y-color-dataset][reducir-y-color-dataset] and [control-database-color][control-database-color] programs. 
 
 #### Dataset_input
 
-Direction and name of the input dataset to [reducir-y-color-dataset][reducir-y-color-dataset]. Default "ffhq-dataset-v2"
+Direction and name of the input dataset to reducir-y-color-dataset. Default "ffhq-dataset-v2"
 
-#### Datase_output
+#### Dataset_output
 
-Direction and name of the output of [reducir-y-color-dataset][reducir-y-color-dataset] and input of [control-dataset-color][control-dataset-color]. Default "ffhq-dataset-color"
+Direction and name of the output of reducir-y-color-dataset and input of control-database-color. Default "ffhq-dataset-color"
 
 ## General
 
@@ -153,17 +153,16 @@ Suffix of the json files that have face and landmark detection. Default "detecti
 Suffix of the json files that have facial features calculations. Default "data"
 
 
-[from-file]:(https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#facial-feature-from-file)
-[from-video]:(https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#facial-feature-from-video)
-[camera-to-video]:(https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#camera-to-video)
-[show-video]:(https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#show-video)
-[roll-angle]:(https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#roll-angle)
-[yaw-angle]:(https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#yaw-angle)
-
+[from-file]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#facial-feature-from-file
+[from-video]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#facial-feature-from-video
+[camera-to-video]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#camera-to-video
+[show-video]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#show-video
+[roll-angle]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#roll-angle
+[yaw-angle]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Programs#yaw-angle
 [reducir-y-color-dataset]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#reducir-y-color-dataset
 [reducir-y-binarizar-dataset]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#reducir-y-binarizar-dataset
 [control-database-color]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#control-database-color
-[control-databae-binarizada]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#control-databae-binarizada
+[control-database-binarizada]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#control-databae-binarizada
 [control-database-headpose]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#control-database-headpose
 [control-database-continuous]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#control-database-continuous
 
