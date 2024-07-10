@@ -40,4 +40,6 @@ This function takes a list of sting numbers with left 0 (ex: 0001) and return a 
 
 # More infromation 
 
+Find more about face database on [database analisis](https://docs.google.com/document/d/1A-Hj8deddx7jbpfZL--i_uNM0AxQyMDht6pDvQSzAeI/edit#heading=h.b1rjqzjx85r9)
+
 Find more about the programs inner workings on [miro/Database](https://miro.com/app/board/uXjVKVwTq8w=/)
