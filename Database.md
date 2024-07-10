@@ -1,4 +1,4 @@
-# Mains
+# Programs
 
 ## reducir-y-color-dataset
 
