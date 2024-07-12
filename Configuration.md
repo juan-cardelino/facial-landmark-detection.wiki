@@ -50,7 +50,16 @@ Name of the file of the image output. Default "video_detect"
 
 #### Saving_format
 
-Intager that configurates the saving method of the output, if saving_format < 3, video format, if saving_format > 1, image format. If saving_format = 2, both methods are use. Default 2
+Intager that configurates the output saving format. 
+
+> 1: Video
+>
+> 2: Video and image
+>
+> 3: Image
+
+Default 2.
+
 
 ### From_file
 
