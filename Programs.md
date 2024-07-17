@@ -34,7 +34,7 @@ The program takes camera videos and separates it by frames, then saves all the f
 
 ### show-video
 
-This program takes a video an show on screen
+This program takes a video and shows it on screen
 
 It starts by loading initial setup from [configuracion][configuration].json
 
