@@ -20,7 +20,7 @@ This module main functions use the landmarks to calculte all facial features and
  
 This function takes the name and direction of json file as json_file and json_dir, also takes the amount of faces to unpack as max_faces (unpack minimun between max_faces and faces able in json). It returns the image file name, arrays with landmarks of right_eye, left_eye, forehead, mouth and boundingbox of every face, also returns the amount of faces unpacked.
 
-#### Calculos(right_eye, left_eye, forehead, mouth)
+#### calculate_facial_feature(right_eye, left_eye, forehead, mouth)
 
 This function takes the right eye, left eye, forehead and mouth landmarks to calculate all facial features.
 
