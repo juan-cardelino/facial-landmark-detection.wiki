@@ -60,3 +60,4 @@ The program calculates facial landmarks, then it calculates the face centroid an
 Find more about the programs inner workings on [miro/Programas](https://miro.com/app/board/uXjVKVwTq8w=/)
 
 [configuration]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Configuration
+***
