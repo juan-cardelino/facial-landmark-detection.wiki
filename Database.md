@@ -15,7 +15,7 @@ This program takes the [reducir_y_color_dataset](#reducir_y_color_dataset) json 
 
 ## control_database_binarizada
 
-This program takes the [reducir_y_binarizar_dataset](reducir_y_binarizar_dataset) json out. It calculates how many images were correctly detected, then calculates a confusion matrix for every atribute in the binarized metada, finally calculates accuracy and shows it in consol.
+This program takes the [reducir_y_binarizar_dataset](#reducir_y_binarizar_dataset) json out. It calculates how many images were correctly detected, then calculates a confusion matrix for every atribute in the binarized metada, finally calculates accuracy and shows it in consol.
 
 ## control_database_headpose
 
