@@ -7,7 +7,7 @@ The color data is calculated using the mean pixels
 
 ## reducir_y_binarizar_dataset
 
-This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq_features_dataset). It returns a json with a selection of feature FFHQ metadata binarized
+This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq-features-dataset). It returns a json with a selection of feature FFHQ metadata binarized
 
 ## control_database_color
 
