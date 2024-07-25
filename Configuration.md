@@ -10,11 +10,11 @@ Direction of the folder where the face and landmark detection models are stored.
 
 ### Input_dir
 
-Direction of the folder where the images to process by [facial_featur_from_file][file] program are stored. Default "input"
+Direction of the folder where the images to process by [facial_feature_from_file][from_file] program are stored. Default "input"
 
 ### Output_dir
 
-Direction of the folder for the outputs of [facial_featur_from_video][from_video], [camera_to_video][camera_to_video], [roll_angle][roll_angle] and [yaw_angle][yaw_angle] programs. Default "output"
+Direction of the folder for the outputs of [facial_feature_from_video][from_video], [camera_to_video][camera_to_video], [roll_angle][roll_angle] and [yaw_angle][yaw_angle] programs. Default "output"
 
 ###  Aligned_gir
 
