@@ -171,7 +171,7 @@ Suffix of the json files that have facial features calculations. Default "data"
 [reducir_y_color_dataset]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#reducir_y_color_dataset
 [reducir_y_binarizar_dataset]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#reducir_y_binarizar_dataset
 [control_database_color]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#control_database_color
-[control_database_binarizada]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#control_databae_binarizada
+[control_database_binarizada]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#control_database_binarizada
 [control_database_headpose]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#control_database_headpose
 [control_database_continuous]:https://github.com/juan-cardelino/facial-landmark-detection/wiki/Database#control_database_continuous
 
