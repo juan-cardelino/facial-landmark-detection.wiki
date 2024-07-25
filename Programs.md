@@ -1,6 +1,6 @@
 ## Facial feature
 
-### facial-feature-from-file
+### facial_feature_from_file
 
 This program calculate facial features from images in an [input folder](https://github.com/juan-cardelino/facial-landmark-detection/wiki/Configuration#path) and save them in a json file
 
@@ -14,7 +14,7 @@ The second stage use the previously found landmarks and the [procesamiento modul
 
 The third stage use the [alinear module](https://github.com/juan-cardelino/facial-landmark-detection/wiki/Modules#alinear) to rotate the image to line up the biggest face and cropp ir by the bounding box.
 
-### facial-feature-from-video
+### facial_feature_from_video
 
 This program calculate facial features from a video capture and save them in another video
 
@@ -24,7 +24,7 @@ The program separates the video capture by frames, for each frame it detects if 
 
 ## Tools
 
-### camera-to-video
+### camera_to_video
 
 This program takes a camera capture and transforms it into a video file.
 
@@ -32,7 +32,7 @@ It starts by loading initial setup from [configuracion][configuration].json
 
 The program takes camera videos and separates it by frames, then saves all the frames in a video output
 
-### show-video
+### show_video
 
 This program takes a video and shows it on screen
 
@@ -40,7 +40,7 @@ It starts by loading initial setup from [configuracion][configuration].json
 
 The program separate the video capture by frames and show them on screen.
 
-### roll-angle
+### roll_angle
 
 This program takes a video and estimates the roll angle of the faces present in the video.
 
@@ -48,7 +48,7 @@ It starts by loading initial setup from [configuracion][configuration].json.
 
 The program calculates facial landmarks, then calculates de roll angle of the face.
 
-### yaw-angle
+### yaw_angle
 
 This program takes a video and estimates the yaw angle of the faces present in the video.
 
