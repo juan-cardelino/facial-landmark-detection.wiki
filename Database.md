@@ -19,7 +19,7 @@ This program takes the [reducir_y_binarizar_dataset](reducir_y_binarizar_dataset
 
 ## control-database-headpose
 
-This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq_features_dataset). It extracts the headpose metada and trys many umbrals for the binarization of the data, it calculates a confusion matrix for every binarization and calculates which was the best. It display the best umbral in consol
+This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq-features-dataset). It extracts the headpose metada and trys many umbrals for the binarization of the data, it calculates a confusion matrix for every binarization and calculates which was the best. It display the best umbral in consol
 
 ## control-database-continuous
 
