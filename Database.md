@@ -13,7 +13,7 @@ This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq-featu
 
 This program takes the [reducir_y_color_dataset](#reducir_y_color_dataset) json output. It calculates how many images were correctly detected and plots the colors of the images discriminating which were detected or not.
 
-## control-databae-binarizada
+## control-database-binarizada
 
 This program takes the [reducir_y_binarizar_dataset](reducir_y_binarizar_dataset) json out. It calculates how many images were correctly detected, then calculates a confusion matrix for every atribute in the binarized metada, finally calculates accuracy and shows it in consol.
 
