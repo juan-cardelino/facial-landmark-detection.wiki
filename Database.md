@@ -23,7 +23,7 @@ This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq_featu
 
 ## control-database-continuous
 
-This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq_features_dataset). It calculates how many images were correctly detected, then extracts the headpose metadata and plots the headpose angle discriminating which were detected or not
+This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq-features-dataset). It calculates how many images were correctly detected, then extracts the headpose metadata and plots the headpose angle discriminating which were detected or not
 
 # Modules
 
