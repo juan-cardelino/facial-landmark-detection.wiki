@@ -1,29 +1,29 @@
 # Programs
 
-## reducir-y-color-dataset
+## reducir_y_color_dataset
 
 This program take the [FFHQ metada](https://drive.google.com/file/d/16N0RV4fHI6joBuKbQAoG34V_cQk7vxSA/view). It returns a json with a selection of FFHQ metada and extra color data calculate by the program.
 The color data is calculated using the mean pixels
 
-## reducir-y-binarizar-dataset
+## reducir_y_binarizar_dataset
 
-This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq-features-dataset). It returns a json with a selection of feature FFHQ metadata binarized
+This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq_features_dataset). It returns a json with a selection of feature FFHQ metadata binarized
 
-## control-database-color
+## control_database_color
 
-This program takes the [reducir-y-color-dataset](#reducir-y-color-dataset) json output. It calculates how many images were correctly detected and plots the colors of the images discriminating which were detected or not.
+This program takes the [reducir_y_color_dataset](#reducir_y_color_dataset) json output. It calculates how many images were correctly detected and plots the colors of the images discriminating which were detected or not.
 
 ## control-databae-binarizada
 
-This program takes the [reducir-y-binarizar-dataset](reducir-y-binarizar-dataset) json out. It calculates how many images were correctly detected, then calculates a confusion matrix for every atribute in the binarized metada, finally calculates accuracy and shows it in consol.
+This program takes the [reducir_y_binarizar_dataset](reducir_y_binarizar_dataset) json out. It calculates how many images were correctly detected, then calculates a confusion matrix for every atribute in the binarized metada, finally calculates accuracy and shows it in consol.
 
 ## control-database-headpose
 
-This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq-features-dataset). It extracts the headpose metada and trys many umbrals for the binarization of the data, it calculates a confusion matrix for every binarization and calculates which was the best. It display the best umbral in consol
+This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq_features_dataset). It extracts the headpose metada and trys many umbrals for the binarization of the data, it calculates a confusion matrix for every binarization and calculates which was the best. It display the best umbral in consol
 
 ## control-database-continuous
 
-This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq-features-dataset). It calculates how many images were correctly detected, then extracts the headpose metadata and plots the headpose angle discriminating which were detected or not
+This program takes the feature [FFHQ dataset](https://github.com/DCGM/ffhq_features_dataset). It calculates how many images were correctly detected, then extracts the headpose metadata and plots the headpose angle discriminating which were detected or not
 
 # Modules
 
