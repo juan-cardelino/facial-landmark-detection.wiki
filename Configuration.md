@@ -42,7 +42,7 @@ Direction and file name of the video to process, if video_file = 0, the video to
 
 #### Video_output
 
-Name of the file of the video output. Default "feature_from_video"
+Name of the file of the video output. Default "feature-from-video"
 
 #### Video_detect
 
@@ -115,7 +115,7 @@ Direction of the input dataset jsons to reducir_y_binarizar_dataset, control_dat
 
 #### Dataset_binarizada
 
-Direction and name of the output of reducir_y_binarizar_dataset and input of control_database_binarizada. Default "ffhq_feature_dataset_binarizado"
+Direction and name of the output of reducir_y_binarizar_dataset and input of control_database_binarizada. Default "ffhq-feature-dataset-binarizado"
 
 ### Color_dataset
 
@@ -127,7 +127,7 @@ Direction and name of the input dataset to reducir-y-color-dataset. Default "ffh
 
 #### Dataset_output
 
-Direction and name of the output of reducir_y_color_dataset and input of control_database_color. Default "ffhq_dataset_color"
+Direction and name of the output of reducir_y_color_dataset and input of control_database_color. Default "ffhq-dataset-color"
 
 ## General
 
